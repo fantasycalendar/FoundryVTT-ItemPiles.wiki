@@ -1,4 +1,4 @@
-## API
+## Table of Contents
 
 ### ItemPiles.API.openItemPile(target)
 *(async)*
