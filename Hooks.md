@@ -1,51 +1,53 @@
-# Table of Contents
+## Table of Contents
 
-## Generic
-- [item-piles-ready](#item-piles-ready)
-- [item-piles-preTransferEverything](#item-piles-preTransferEverything)
-- [item-piles-transferEverything](#item-piles-transferEverything)
+- [Generic](#Generic)
+  - [item-piles-ready](#item-piles-ready)
+  - [item-piles-preTransferEverything](#item-piles-preTransferEverything)
+  - [item-piles-transferEverything](#item-piles-transferEverything)
 
-## Item Piles
-- [item-piles-preCreateItemPile](#item-piles-preCreateItemPile)
-- [item-piles-createItemPile](#item-piles-createItemPile)
-- [item-piles-preUpdateItemPile](#item-piles-preUpdateItemPile)
-- [item-piles-updateItemPile](#item-piles-updateItemPile)
-- [item-piles-preDeleteItemPile](#item-piles-preDeleteItemPile)
-- [item-piles-deleteItemPile](#item-piles-deleteItemPile)
-- [item-piles-preCloseItemPile](#item-piles-preCloseItemPile)
-- [item-piles-closeItemPile](#item-piles-closeItemPile)
-- [item-piles-preOpenItemPile](#item-piles-preOpenItemPile)
-- [item-piles-openItemPile](#item-piles-openItemPile)
-- [item-piles-preLockItemPile](#item-piles-preLockItemPile)
-- [item-piles-lockItemPile](#item-piles-lockItemPile)
-- [item-piles-preUnlockItemPile](#item-piles-preUnlockItemPile)
-- [item-piles-unlockItemPile](#item-piles-unlockItemPile)
-- [item-piles-preTurnIntoItemPile](#item-piles-preTurnIntoItemPile)
-- [item-piles-turnIntoItemPile](#item-piles-turnIntoItemPile)
-- [item-piles-preRevertFromItemPile](#item-piles-preRevertFromItemPile)
-- [item-piles-revertFromItemPile](#item-piles-revertFromItemPile)
+- [Item Piles](#Item-Piles)
+  - [item-piles-preCreateItemPile](#item-piles-preCreateItemPile)
+  - [item-piles-createItemPile](#item-piles-createItemPile)
+  - [item-piles-preUpdateItemPile](#item-piles-preUpdateItemPile)
+  - [item-piles-updateItemPile](#item-piles-updateItemPile)
+  - [item-piles-preDeleteItemPile](#item-piles-preDeleteItemPile)
+  - [item-piles-deleteItemPile](#item-piles-deleteItemPile)
+  - [item-piles-preCloseItemPile](#item-piles-preCloseItemPile)
+  - [item-piles-closeItemPile](#item-piles-closeItemPile)
+  - [item-piles-preOpenItemPile](#item-piles-preOpenItemPile)
+  - [item-piles-openItemPile](#item-piles-openItemPile)
+  - [item-piles-preLockItemPile](#item-piles-preLockItemPile)
+  - [item-piles-lockItemPile](#item-piles-lockItemPile)
+  - [item-piles-preUnlockItemPile](#item-piles-preUnlockItemPile)
+  - [item-piles-unlockItemPile](#item-piles-unlockItemPile)
+  - [item-piles-preTurnIntoItemPile](#item-piles-preTurnIntoItemPile)
+  - [item-piles-turnIntoItemPile](#item-piles-turnIntoItemPile)
+  - [item-piles-preRevertFromItemPile](#item-piles-preRevertFromItemPile)
+  - [item-piles-revertFromItemPile](#item-piles-revertFromItemPile)
 
-## Items
-- [item-piles-preDropItem](#item-piles-preDropItem)
-- [item-piles-dropItem](#item-piles-dropItem)
-- [item-piles-preTransferItem](#item-piles-preTransferItem)
-- [item-piles-transferItem](#item-piles-transferItem)
-- [item-piles-preAddItem](#item-piles-preAddItem)
-- [item-piles-addItem](#item-piles-addItem)
-- [item-piles-preRemoveItem](#item-piles-preRemoveItem)
-- [item-piles-removeItem](#item-piles-removeItem)
-- [item-piles-preTransferAllItems](#item-piles-preTransferAllItems)
-- [item-piles-transferAllItems](#item-piles-transferAllItems)
+- [Items](#Items)
+  - [item-piles-preDropItem](#item-piles-preDropItem)
+  - [item-piles-dropItem](#item-piles-dropItem)
+  - [item-piles-preTransferItem](#item-piles-preTransferItem)
+  - [item-piles-transferItem](#item-piles-transferItem)
+  - [item-piles-preAddItem](#item-piles-preAddItem)
+  - [item-piles-addItem](#item-piles-addItem)
+  - [item-piles-preRemoveItem](#item-piles-preRemoveItem)
+  - [item-piles-removeItem](#item-piles-removeItem)
+  - [item-piles-preTransferAllItems](#item-piles-preTransferAllItems)
+  - [item-piles-transferAllItems](#item-piles-transferAllItems)
 
-## Attributes
-- [item-piles-preTransferAttribute](#item-piles-preTransferAttribute)
-- [item-piles-transferAttribute](#item-piles-transferAttribute)
-- [item-piles-preAddAttribute](#item-piles-preAddAttribute)
-- [item-piles-addAttribute](#item-piles-addAttribute)
-- [item-piles-preRemoveAttribute](#item-piles-preRemoveAttribute)
-- [item-piles-removeAttribute](#item-piles-removeAttribute)
-- [item-piles-preTransferAllAttributes](#item-piles-preTransferAllAttributes)
-- [item-piles-transferAllAttributes](#item-piles-transferAllAttributes)
+- [Attributes](#Attributes)
+  - [item-piles-preTransferAttribute](#item-piles-preTransferAttribute)
+  - [item-piles-transferAttribute](#item-piles-transferAttribute)
+  - [item-piles-preAddAttribute](#item-piles-preAddAttribute)
+  - [item-piles-addAttribute](#item-piles-addAttribute)
+  - [item-piles-preRemoveAttribute](#item-piles-preRemoveAttribute)
+  - [item-piles-removeAttribute](#item-piles-removeAttribute)
+  - [item-piles-preTransferAllAttributes](#item-piles-preTransferAllAttributes)
+  - [item-piles-transferAllAttributes](#item-piles-transferAllAttributes)
+
+## Hooks
 
 ### Generic
 
@@ -471,3 +473,4 @@ Called after all attributes' values was transferred from the source to the targe
 |------------|---------------------|-----------------------------------------------------------------------|
 | sourceUuid | <code>string</code> | The UUID of the source that transferred all of its attributes' values |
 | targetUuid | <code>string</code> | The UUID of the target that received all of the attributes' values    |
+
