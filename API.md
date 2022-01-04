@@ -42,8 +42,7 @@
 pile will be created of that actor, if it is a valid item pile.</p>
 </dd>
 <dt><a href="#transferItem">transferItem(source, target, itemId, quantity, force)</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
-<dd><p>Transfers an item from a source to a target, removing it or subtracting a number of quantity from the first
-to the second one, deleting the item if its quantity reaches 0</p>
+<dd><p>Transfers an item from a source to a target, removing it or subtracting a number of quantity from the first to the second one, deleting the item if its quantity reaches 0</p>
 </dd>
 <dt><a href="#removeItem">removeItem(target, itemId, quantity, force)</a> ⇒ <code>Promise.&lt;Object&gt;</code></dt>
 <dd><p>Subtracts the quantity of an item on an actor. If its quantity reaches 0, the item is removed from the actor.</p>
@@ -215,8 +214,7 @@ pile will be created of that actor, if it is a valid item pile.
 ## ItemPiles.API.transferItem(source, target, itemId, quantity, force) ⇒ <code>Promise.&lt;Object&gt;</code>
 Transfers an item from a source to a target, removing it or subtracting a number of quantity from the first to the second one, deleting the item if its quantity reaches 0
 
-**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity transferred, the item ID that was
-                                             removed from the target, and the item ID that was added to the target  
+**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity transferred, the item ID that was removed from the target, and the item ID that was added to the target.
 
 | Param    | Type                             | Description                              |
 |----------|----------------------------------|------------------------------------------|
@@ -259,8 +257,7 @@ Adds an item to an actor.
 ## ItemPiles.API.transferAllItems(source, target, itemTypeFilters) ⇒ <code>Promise.&lt;Object&gt;</code>
 Transfers all items between the source and the target.
 
-**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
-                                             from the source, and the IDs of every item that was added to the target  
+**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed from the source, and the IDs of every item that was added to the target  
 
 | Param           | Type                             | Description                                                                      |
 |-----------------|----------------------------------|----------------------------------------------------------------------------------|
