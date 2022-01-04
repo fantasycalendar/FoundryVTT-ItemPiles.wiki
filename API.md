@@ -153,9 +153,9 @@ Sets the attributes used to track dynamic attributes in this system
 
 **Kind**: global function  
 
-| Param | Type |
-| --- | --- |
-| inAttributes | <code>array</code> | 
+| Param        | Type                |
+|--------------|---------------------|
+| inAttributes | <code>array</code>  | 
 
 <a name="setItemQuantityAttribute"></a>
 
@@ -164,9 +164,9 @@ Sets the inAttribute used to track the quantity of items in this system
 
 **Kind**: global function  
 
-| Param | Type |
-| --- | --- |
-| inAttribute | <code>string</code> | 
+| Param        | Type                |
+|--------------|---------------------|
+| inAttribute  | <code>string</code> | 
 
 <a name="setItemTypeAttribute"></a>
 
@@ -175,8 +175,8 @@ Sets the attribute used to track the item type in this system
 
 **Kind**: global function  
 
-| Param | Type |
-| --- | --- |
+| Param       | Type                |
+|-------------|---------------------|
 | inAttribute | <code>string</code> | 
 
 <a name="setItemTypeFilters"></a>
@@ -186,8 +186,8 @@ Sets the filters for item types eligible for interaction within this system
 
 **Kind**: global function  
 
-| Param | Type                      |
-| --- |---------------------------|
+| Param     | Type                      |
+|-----------|---------------------------|
 | inFilters | <code>string/array</code> |
 
 <a name="createPile"></a>
@@ -198,9 +198,9 @@ pile will be created of that actor, if it is a valid item pile.
 
 **Kind**: global function  
 
-| Param | Type                        | Default |
-| --- |-----------------------------| --- |
-| position | <code>object</code>         |  | 
+| Param         | Type                        | Default            |
+|---------------|-----------------------------|--------------------|
+| position      | <code>object</code>         |                    | 
 | pileActorName | <code>string/boolean</code> | <code>false</code> | 
 
 <a name="transferItem"></a>
@@ -213,13 +213,13 @@ to the second one, deleting the item if its quantity reaches 0
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity transferred, the item ID that was
                                              removed from the target, and the item ID that was added to the target  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| source | <code>Actor/Token/TokenDocument</code> | The source to transfer the item from |
-| target | <code>Actor/Token/TokenDocument</code> | The target to transfer the item to |
-| itemId | <code>String</code>                    | The ID of the item to transfer |
-| quantity | <code>Number</code>                    | How many of the item to transfer |
-| force | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                                   | Description                              |
+|----------|----------------------------------------|------------------------------------------|
+| source   | <code>Actor/Token/TokenDocument</code> | The source to transfer the item from     |
+| target   | <code>Actor/Token/TokenDocument</code> | The target to transfer the item to       |
+| itemId   | <code>String</code>                    | The ID of the item to transfer           |
+| quantity | <code>Number</code>                    | How many of the item to transfer         |
+| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
 
 <a name="removeItem"></a>
 
@@ -229,12 +229,12 @@ Subtracts the quantity of an item on an actor. If its quantity reaches 0, the it
 **Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity removed and the item ID that was removed  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| target | <code>Actor/Token/TokenDocument</code> | The target to remove an item from |
-| itemId | <code>String</code>                    | The itemId to remove from the target |
-| quantity | <code>Number</code>                    | How many of the items to remove |
-| force | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                                   | Description                              |
+|----------|----------------------------------------|------------------------------------------|
+| target   | <code>Actor/Token/TokenDocument</code> | The target to remove an item from        |
+| itemId   | <code>String</code>                    | The itemId to remove from the target     |
+| quantity | <code>Number</code>                    | How many of the items to remove          |
+| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
 
 <a name="addItem"></a>
 
@@ -244,12 +244,12 @@ Adds an item to an actor.
 **Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity added and the item ID that was added  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| target | <code>Actor/TokenDocument/Token</code> | The target to add an item to |
-| itemData | <code>Object</code>                    | The item's data to add to this target |
-| quantity | <code>Number</code>                    | Number of them items to add |
-| force | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                                   | Description                              |
+|----------|----------------------------------------|------------------------------------------|
+| target   | <code>Actor/TokenDocument/Token</code> | The target to add an item to             |
+| itemData | <code>Object</code>                    | The item's data to add to this target    |
+| quantity | <code>Number</code>                    | Number of them items to add              |
+| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
 
 <a name="transferAllItems"></a>
 
@@ -260,10 +260,10 @@ Transfers all items between the source and the target.
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
                                              from the source, and the IDs of every item that was added to the target  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| source | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items from |
-| target | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items |
+| Param           | Type                                   | Description                                                                      |
+|-----------------|----------------------------------------|----------------------------------------------------------------------------------|
+| source          | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items from                                             |
+| target          | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items                                               |
 | itemTypeFilters | <code>Array/Boolean</code>             | Array of item types to filter - will default to module settings if none provided |
 
 <a name="transferAttribute"></a>
@@ -274,12 +274,12 @@ Transfers a set quantity of an attribute from a source to a target, removing it 
 **Kind**: global function  
 **Returns**: <code>Promise</code> - The number of the attribute that were transferred  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| source | <code>Actor/Token/TokenDocument</code> | The source to transfer the attribute from |
-| target | <code>Actor/Token/TokenDocument</code> | The target to transfer the attribute to |
-| attribute | <code>String</code>                    | The path to the attribute to transfer |
-| quantity | <code>Number</code>                    | How many of the attribute to transfer |
+| Param     | Type                                   | Description                               |
+|-----------|----------------------------------------|-------------------------------------------|
+| source    | <code>Actor/Token/TokenDocument</code> | The source to transfer the attribute from |
+| target    | <code>Actor/Token/TokenDocument</code> | The target to transfer the attribute to   |
+| attribute | <code>String</code>                    | The path to the attribute to transfer     |
+| quantity  | <code>Number</code>                    | How many of the attribute to transfer     |
 
 <a name="removeAttribute"></a>
 
@@ -289,11 +289,11 @@ Subtracts a set quantity of an attribute on an actor
 **Kind**: global function  
 **Returns**: <code>Promise</code> - Returns how much quantity of the attribute were removed from the target  
 
-| Param | Type                             | Description |
-| --- |----------------------------------| --- |
-| target | <code>Token/TokenDocument</code> | The target whose attribute will have a set quantity from it |
-| attribute | <code>String</code>              | The path of the attribute to remove from the target |
-| quantity | <code>Number</code>              | How many of the attribute's quantity to remove |
+| Param     | Type                             | Description                                                 |
+|-----------|----------------------------------|-------------------------------------------------------------|
+| target    | <code>Token/TokenDocument</code> | The target whose attribute will have a set quantity from it |
+| attribute | <code>String</code>              | The path of the attribute to remove from the target         |
+| quantity  | <code>Number</code>              | How many of the attribute's quantity to remove              |
 
 <a name="addAttribute"></a>
 
@@ -303,11 +303,11 @@ Adds a set quantity of an attribute on an actor
 **Kind**: global function  
 **Returns**: <code>Promise</code> - Returns how much quantity of the attribute were added to the target  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| target | <code>Actor/Token/TokenDocument</code> | The target whose attribute will have a set quantity added to it |
-| attribute | <code>String</code>                    | The path of the attribute to add to |
-| quantity | <code>Number</code>                    | How many of the attribute's quantity to add |
+| Param     | Type                                   | Description                                                     |
+|-----------|----------------------------------------|-----------------------------------------------------------------|
+| target    | <code>Actor/Token/TokenDocument</code> | The target whose attribute will have a set quantity added to it |
+| attribute | <code>String</code>                    | The path of the attribute to add to                             |
+| quantity  | <code>Number</code>                    | How many of the attribute's quantity to add                     |
 
 <a name="transferAllAttributes"></a>
 
@@ -318,10 +318,10 @@ Transfers all dynamic attributes from a source to a target, removing it or subtr
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing attributes that were transferred as keys with
                                              the values being the quantity of that attribute that was transferred  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
+| Param  | Type                                   | Description                                |
+|--------|----------------------------------------|--------------------------------------------|
 | source | <code>Actor/Token/TokenDocument</code> | The source to transfer the attributes from |
-| target | <code>Actor/Token/TokenDocument</code> | The target to transfer the attributes to |
+| target | <code>Actor/Token/TokenDocument</code> | The target to transfer the attributes to   |
 
 <a name="transferEverything"></a>
 
@@ -332,11 +332,11 @@ Transfers all items and attributes between the source and the target.
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
                                              from the source, and the IDs of every item that was added to the target  
 
-| Param | Type                                   | Description |
-| --- |----------------------------------------| --- |
-| source | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items and attributes from |
-| target | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items and attributes |
-| itemTypeFilters | <code>Array/Boolean</code>             | Item types to filter |
+| Param           | Type                                   | Description                                         |
+|-----------------|----------------------------------------|-----------------------------------------------------|
+| source          | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items and attributes from |
+| target          | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items and attributes   |
+| itemTypeFilters | <code>Array/Boolean</code>             | Item types to filter                                |
 
 <a name="turnTokenIntoItemPile"></a>
 
@@ -345,10 +345,10 @@ Turns a token and its actor into an item pile
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
-| target | <code>Token/TokenDocument</code> | 
-| settings | <code>object</code>              | 
+| Param         | Type                             |
+|---------------|----------------------------------|
+| target        | <code>Token/TokenDocument</code> | 
+| settings      | <code>object</code>              | 
 | tokenSettings | <code>object</code>              | 
 
 <a name="revertTokenFromItemPile"></a>
@@ -358,9 +358,9 @@ Reverts a token from an item pile into a normal token and actor
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
-| target | <code>Token/TokenDocument</code> | 
+| Param         | Type                             |
+|---------------|----------------------------------|
+| target        | <code>Token/TokenDocument</code> | 
 | tokenSettings | <code>object</code>              | 
 
 <a name="rerenderTokenHud"></a>
@@ -376,9 +376,9 @@ Opens a pile if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default |
-| --- |------------------------------------------| --- |
-| target | <code>Token/TokenDocument</code>         |  | 
+| Param            | Type                                     | Default            |
+|------------------|------------------------------------------|--------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | 
 | interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> | 
 
 <a name="closeItemPile"></a>
@@ -388,10 +388,10 @@ Closes a pile if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default | Description |
-| --- |------------------------------------------| --- | --- |
-| target | <code>Token/TokenDocument</code>         |  | Target pile to close |
-| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |  |
+| Param            | Type                                     | Default            | Description          |
+|------------------|------------------------------------------|--------------------|----------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | Target pile to close |
+| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |                      |
 
 <a name="toggleItemPileClosed"></a>
 
@@ -400,10 +400,10 @@ Toggles a pile's closed state if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default | Description |
-| --- |------------------------------------------| --- | --- |
-| target | <code>Token/TokenDocument</code>         |  | Target pile to open or close |
-| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |  |
+| Param            | Type                                     | Default            | Description                  |
+|------------------|------------------------------------------|--------------------|------------------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | Target pile to open or close |
+| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |                              |
 
 <a name="lockItemPile"></a>
 
@@ -412,10 +412,10 @@ Locks a pile if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default | Description |
-| --- |------------------------------------------| --- | --- |
-| target | <code>Token/TokenDocument</code>         |  | Target pile to lock |
-| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |  |
+| Param            | Type                                     | Default            | Description         |
+|------------------|------------------------------------------|--------------------|---------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | Target pile to lock |
+| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |                     |
 
 <a name="unlockItemPile"></a>
 
@@ -424,10 +424,10 @@ Unlocks a pile if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default | Description |
-| --- |------------------------------------------| --- | --- |
-| target | <code>Token/TokenDocument</code>         |  | Target pile to unlock |
-| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |  |
+| Param            | Type                                     | Default            | Description           |
+|------------------|------------------------------------------|--------------------|-----------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | Target pile to unlock |
+| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |                       |
 
 <a name="toggleItemPileLocked"></a>
 
@@ -436,10 +436,10 @@ Toggles a pile's locked state if it is enabled and a container
 
 **Kind**: global function  
 
-| Param | Type                                     | Default | Description |
-| --- |------------------------------------------| --- | --- |
-| target | <code>Token/TokenDocument</code>         |  | Target pile to lock or unlock |
-| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |  |
+| Param            | Type                                     | Default            | Description                   |
+|------------------|------------------------------------------|--------------------|-------------------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | Target pile to lock or unlock |
+| interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> |                               |
 
 <a name="rattleItemPile"></a>
 
@@ -448,8 +448,8 @@ Causes the item pile to play a sound as it was attempted to be opened, but was l
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
+| Param  | Type                             |
+|--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
 
 <a name="isItemPileLocked"></a>
@@ -459,8 +459,8 @@ Whether an item pile is locked. If it is not enabled or not a container, it is a
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
+| Param  | Type                             |
+|--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
 
 <a name="isItemPileClosed"></a>
@@ -470,8 +470,8 @@ Whether an item pile is closed. If it is not enabled or not a container, it is a
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
+| Param  | Type                             |
+|--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
 
 <a name="isItemPileContainer"></a>
@@ -481,8 +481,8 @@ Whether an item pile is a container. If it is not enabled, it is always false.
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
+| Param  | Type                             |
+|--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
 
 <a name="updateItemPile"></a>
@@ -492,10 +492,10 @@ Updates a pile with new data.
 
 **Kind**: global function  
 
-| Param | Type                                     | Default |
-| --- |------------------------------------------| --- |
-| target | <code>Token/TokenDocument</code>         |  | 
-| newData |                                          |  | 
+| Param            | Type                                     | Default            |
+|------------------|------------------------------------------|--------------------|
+| target           | <code>Token/TokenDocument</code>         |                    | 
+| newData          |                                          |                    | 
 | interactingToken | <code>Token/TokenDocument/Boolean</code> | <code>false</code> | 
 
 <a name="deleteItemPile"></a>
@@ -505,8 +505,8 @@ Deletes a pile, calling the relevant hooks.
 
 **Kind**: global function  
 
-| Param | Type                             |
-| --- |----------------------------------|
+| Param  | Type                             |
+|--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> |
 
 <a name="isValidItemPile"></a>
@@ -516,8 +516,8 @@ Whether a given document is a valid pile or not
 
 **Kind**: global function  
 
-| Param |
-| --- |
+| Param    |
+|----------|
 | document | 
 
 <a name="refreshItemPile"></a>
@@ -527,8 +527,8 @@ Refreshes the target image of an item pile, ensuring it remains in sync
 
 **Kind**: global function  
 
-| Param |
-| --- |
+| Param  |
+|--------|
 | target | 
 
 <a name="rerenderItemPileInventoryApplication"></a>
@@ -538,10 +538,10 @@ Causes all connected users to re-render a specific pile's inventory UI
 
 **Kind**: global function  
 
-| Param | Default |
-| --- | --- |
-| inPileUuid |  | 
-| deleted | <code>false</code> |
+| Param      | Default            |
+|------------|--------------------|
+| inPileUuid |                    | 
+| deleted    | <code>false</code> |
 
 <a name="isItemTypeDisallowed"></a>
 
@@ -551,7 +551,8 @@ or not, returning the type if it is NOT allowed.
 
 **Kind**: global function  
 
-| Param | Type                       | Default |
-| --- |----------------------------| --- |
-| item | <code>Item/Object</code>   |  | 
+| Param          | Type                       | Default            |
+|----------------|----------------------------|--------------------|
+| item           | <code>Item/Object</code>   |                    | 
 | itemTypeFilter | <code>Array/Boolean</code> | <code>false</code> | 
+
