@@ -1,7 +1,7 @@
 ## Members
 
 <dl>
-### <a href="#DYNAMIC_ATTRIBUTES">DYNAMIC_ATTRIBUTES</a> ⇒ <code>Array</code>
+<a href="#DYNAMIC_ATTRIBUTES">DYNAMIC_ATTRIBUTES</a> ⇒ <code>Array</code>
 <dd><p>The attributes used to track dynamic attributes in this system</p>
 </dd>
 <dt><a href="#ITEM_QUANTITY_ATTRIBUTE">ITEM_QUANTITY_ATTRIBUTE</a> ⇒ <code>String</code></dt>
