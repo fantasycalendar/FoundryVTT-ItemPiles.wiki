@@ -1,6 +1,9 @@
 ## Members
 
 <dl>
+<dt><a href="#ACTOR_CLASS_TYPE">ACTOR_CLASS_TYPE</a> ⇒ <code>String</code></dt>
+<dd><p>The actor class type used for the original item pile actor in this system</p>
+</dd>
 <dt><a href="#DYNAMIC_ATTRIBUTES">DYNAMIC_ATTRIBUTES</a> ⇒ <code>Array</code></dt>
 <dd><p>The attributes used to track dynamic attributes in this system</p>
 </dd>
@@ -17,6 +20,10 @@
 
 ## Functions
 
+<dl>
+<dt><a href="#setActorClassType">setActorClassType(inClassType)</a> ⇒ <code>Promise</code></dt>
+<dd><p>Sets the actor class type used for the original item pile actor in this system</p>
+</dd>
 <dl>
 <dt><a href="#setDynamicAttributes">setDynamicAttributes(inAttributes)</a> ⇒ <code>Promise</code></dt>
 <dd><p>Sets the attributes used to track dynamic attributes in this system</p>
@@ -122,36 +129,44 @@ or not, returning the type if it is NOT allowed.</p>
 </dd>
 </dl>
 
+<a name="ACTOR_CLASS_TYPE"></a>
+
+## ItemPiles.API.ACTOR\_CLASS\_TYPE ⇒ <code>String</code>
+The actor class type used for the original item pile actor in this system
+
 <a name="DYNAMIC_ATTRIBUTES"></a>
 
 ## ItemPiles.API.DYNAMIC\_ATTRIBUTES ⇒ <code>Array</code>
 The attributes used to track dynamic attributes in this system
 
-**Kind**: global variable  
 <a name="ITEM_QUANTITY_ATTRIBUTE"></a>
 
 ## ItemPiles.API.ITEM\_QUANTITY\_ATTRIBUTE ⇒ <code>String</code>
 The attribute used to track the quantity of items in this system
 
-**Kind**: global variable  
 <a name="ITEM_TYPE_ATTRIBUTE"></a>
 
 ## ItemPiles.API.ITEM\_TYPE\_ATTRIBUTE ⇒ <code>String</code>
 The attribute used to track the item type in this system
 
-**Kind**: global variable  
 <a name="ITEM_TYPE_FILTERS"></a>
 
 ## ItemPiles.API.ITEM\_TYPE\_FILTERS ⇒ <code>Array</code>
 The filters for item types eligible for interaction within this system
 
-**Kind**: global variable  
+<a name="setActorClassType"></a>
+
+## ItemPiles.API.setActorClassType(inClassType) ⇒ <code>Promise</code>
+Sets the actor class type used for the original item pile actor in this system
+
+| Param         | Type                |
+|---------------|---------------------|
+| inClassType   | <code>string</code> | 
+
 <a name="setDynamicAttributes"></a>
 
 ## ItemPiles.API.setDynamicAttributes(inAttributes) ⇒ <code>Promise</code>
 Sets the attributes used to track dynamic attributes in this system
-
-**Kind**: global function  
 
 | Param        | Type                |
 |--------------|---------------------|
@@ -162,8 +177,6 @@ Sets the attributes used to track dynamic attributes in this system
 ## ItemPiles.API.setItemQuantityAttribute(inAttribute) ⇒ <code>Promise</code>
 Sets the inAttribute used to track the quantity of items in this system
 
-**Kind**: global function  
-
 | Param        | Type                |
 |--------------|---------------------|
 | inAttribute  | <code>string</code> | 
@@ -173,8 +186,6 @@ Sets the inAttribute used to track the quantity of items in this system
 ## ItemPiles.API.setItemTypeAttribute(inAttribute) ⇒ <code>String</code>
 Sets the attribute used to track the item type in this system
 
-**Kind**: global function  
-
 | Param       | Type                |
 |-------------|---------------------|
 | inAttribute | <code>string</code> | 
@@ -183,8 +194,6 @@ Sets the attribute used to track the item type in this system
 
 ## ItemPiles.API.setItemTypeFilters(inFilters) ⇒ <code>Promise</code>
 Sets the filters for item types eligible for interaction within this system
-
-**Kind**: global function  
 
 | Param     | Type                      |
 |-----------|---------------------------|
@@ -196,8 +205,6 @@ Sets the filters for item types eligible for interaction within this system
 Creates the default item pile at a location. If provided an actor's name, an item
 pile will be created of that actor, if it is a valid item pile.
 
-**Kind**: global function  
-
 | Param         | Type                        | Default            |
 |---------------|-----------------------------|--------------------|
 | position      | <code>object</code>         |                    | 
@@ -206,10 +213,8 @@ pile will be created of that actor, if it is a valid item pile.
 <a name="transferItem"></a>
 
 ## ItemPiles.API.transferItem(source, target, itemId, quantity, force) ⇒ <code>Promise.&lt;Object&gt;</code>
-Transfers an item from a source to a target, removing it or subtracting a number of quantity from the first
-to the second one, deleting the item if its quantity reaches 0
+Transfers an item from a source to a target, removing it or subtracting a number of quantity from the first to the second one, deleting the item if its quantity reaches 0
 
-**Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity transferred, the item ID that was
                                              removed from the target, and the item ID that was added to the target  
 
@@ -226,7 +231,6 @@ to the second one, deleting the item if its quantity reaches 0
 ## ItemPiles.API.removeItem(target, itemId, quantity, force) ⇒ <code>Promise.&lt;Object&gt;</code>
 Subtracts the quantity of an item on an actor. If its quantity reaches 0, the item is removed from the actor.
 
-**Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity removed and the item ID that was removed  
 
 | Param    | Type                                   | Description                              |
@@ -241,7 +245,6 @@ Subtracts the quantity of an item on an actor. If its quantity reaches 0, the it
 ## ItemPiles.API.addItem(target, itemData, quantity, force) ⇒ <code>Promise.&lt;Object&gt;</code>
 Adds an item to an actor.
 
-**Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity added and the item ID that was added  
 
 | Param    | Type                                   | Description                              |
@@ -256,7 +259,6 @@ Adds an item to an actor.
 ## ItemPiles.API.transferAllItems(source, target, itemTypeFilters) ⇒ <code>Promise.&lt;Object&gt;</code>
 Transfers all items between the source and the target.
 
-**Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
                                              from the source, and the IDs of every item that was added to the target  
 
@@ -271,7 +273,6 @@ Transfers all items between the source and the target.
 ## ItemPiles.API.transferAttribute(source, target, attribute, quantity) ⇒ <code>Promise</code>
 Transfers a set quantity of an attribute from a source to a target, removing it or subtracting from the source and adds it the target
 
-**Kind**: global function  
 **Returns**: <code>Promise</code> - The number of the attribute that were transferred  
 
 | Param     | Type                                   | Description                               |
@@ -286,7 +287,6 @@ Transfers a set quantity of an attribute from a source to a target, removing it 
 ## ItemPiles.API.removeAttribute(target, attribute, quantity) ⇒ <code>Promise</code>
 Subtracts a set quantity of an attribute on an actor
 
-**Kind**: global function  
 **Returns**: <code>Promise</code> - Returns how much quantity of the attribute were removed from the target  
 
 | Param     | Type                             | Description                                                 |
@@ -300,7 +300,6 @@ Subtracts a set quantity of an attribute on an actor
 ## ItemPiles.API.addAttribute(target, attribute, quantity) ⇒ <code>Promise</code>
 Adds a set quantity of an attribute on an actor
 
-**Kind**: global function  
 **Returns**: <code>Promise</code> - Returns how much quantity of the attribute were added to the target  
 
 | Param     | Type                                   | Description                                                     |
@@ -314,7 +313,6 @@ Adds a set quantity of an attribute on an actor
 ## ItemPiles.API.transferAllAttributes(source, target) ⇒ <code>Promise.&lt;Object&gt;</code>
 Transfers all dynamic attributes from a source to a target, removing it or subtracting from the source and adding them to the target
 
-**Kind**: global function  
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing attributes that were transferred as keys with
                                              the values being the quantity of that attribute that was transferred  
 
@@ -328,9 +326,7 @@ Transfers all dynamic attributes from a source to a target, removing it or subtr
 ## ItemPiles.API.transferEverything(source, target, itemTypeFilters) ⇒ <code>Promise.&lt;Object&gt;</code>
 Transfers all items and attributes between the source and the target.
 
-**Kind**: global function  
-**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
-                                             from the source, and the IDs of every item that was added to the target  
+**Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed from the source, and the IDs of every item that was added to the target  
 
 | Param           | Type                                   | Description                                         |
 |-----------------|----------------------------------------|-----------------------------------------------------|
@@ -343,8 +339,6 @@ Transfers all items and attributes between the source and the target.
 ## ItemPiles.API.turnTokenIntoItemPile(target, settings, tokenSettings) ⇒ <code>Promise</code>
 Turns a token and its actor into an item pile
 
-**Kind**: global function  
-
 | Param         | Type                             |
 |---------------|----------------------------------|
 | target        | <code>Token/TokenDocument</code> | 
@@ -356,8 +350,6 @@ Turns a token and its actor into an item pile
 ## ItemPiles.API.revertTokenFromItemPile(target, tokenSettings) ⇒ <code>Promise</code>
 Reverts a token from an item pile into a normal token and actor
 
-**Kind**: global function  
-
 | Param         | Type                             |
 |---------------|----------------------------------|
 | target        | <code>Token/TokenDocument</code> | 
@@ -367,14 +359,10 @@ Reverts a token from an item pile into a normal token and actor
 
 ## ItemPiles.API.rerenderTokenHud() ⇒ <code>Promise</code>
 Causes every user's token HUD to rerender
-
-**Kind**: global function  
 <a name="openItemPile"></a>
 
 ## ItemPiles.API.openItemPile(target, interactingToken) ⇒ <code>Promise</code>
 Opens a pile if it is enabled and a container
-
-**Kind**: global function  
 
 | Param            | Type                                     | Default            |
 |------------------|------------------------------------------|--------------------|
@@ -386,8 +374,6 @@ Opens a pile if it is enabled and a container
 ## ItemPiles.API.closeItemPile(target, interactingToken) ⇒ <code>Promise</code>
 Closes a pile if it is enabled and a container
 
-**Kind**: global function  
-
 | Param            | Type                                     | Default            | Description          |
 |------------------|------------------------------------------|--------------------|----------------------|
 | target           | <code>Token/TokenDocument</code>         |                    | Target pile to close |
@@ -397,8 +383,6 @@ Closes a pile if it is enabled and a container
 
 ## ItemPiles.API.toggleItemPileClosed(target, interactingToken) ⇒ <code>Promise</code>
 Toggles a pile's closed state if it is enabled and a container
-
-**Kind**: global function  
 
 | Param            | Type                                     | Default            | Description                  |
 |------------------|------------------------------------------|--------------------|------------------------------|
@@ -410,8 +394,6 @@ Toggles a pile's closed state if it is enabled and a container
 ## ItemPiles.API.lockItemPile(target, interactingToken) ⇒ <code>Promise</code>
 Locks a pile if it is enabled and a container
 
-**Kind**: global function  
-
 | Param            | Type                                     | Default            | Description         |
 |------------------|------------------------------------------|--------------------|---------------------|
 | target           | <code>Token/TokenDocument</code>         |                    | Target pile to lock |
@@ -421,8 +403,6 @@ Locks a pile if it is enabled and a container
 
 ## ItemPiles.API.unlockItemPile(target, interactingToken) ⇒ <code>Promise</code>
 Unlocks a pile if it is enabled and a container
-
-**Kind**: global function  
 
 | Param            | Type                                     | Default            | Description           |
 |------------------|------------------------------------------|--------------------|-----------------------|
@@ -434,8 +414,6 @@ Unlocks a pile if it is enabled and a container
 ## ItemPiles.API.toggleItemPileLocked(target, interactingToken) ⇒ <code>Promise</code>
 Toggles a pile's locked state if it is enabled and a container
 
-**Kind**: global function  
-
 | Param            | Type                                     | Default            | Description                   |
 |------------------|------------------------------------------|--------------------|-------------------------------|
 | target           | <code>Token/TokenDocument</code>         |                    | Target pile to lock or unlock |
@@ -446,8 +424,6 @@ Toggles a pile's locked state if it is enabled and a container
 ## ItemPiles.API.rattleItemPile(target) ⇒ <code>Promise.&lt;boolean&gt;</code>
 Causes the item pile to play a sound as it was attempted to be opened, but was locked
 
-**Kind**: global function  
-
 | Param  | Type                             |
 |--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
@@ -456,8 +432,6 @@ Causes the item pile to play a sound as it was attempted to be opened, but was l
 
 ## ItemPiles.API.isItemPileLocked(target) ⇒ <code>boolean</code>
 Whether an item pile is locked. If it is not enabled or not a container, it is always false.
-
-**Kind**: global function  
 
 | Param  | Type                             |
 |--------|----------------------------------|
@@ -468,8 +442,6 @@ Whether an item pile is locked. If it is not enabled or not a container, it is a
 ## ItemPiles.API.isItemPileClosed(target) ⇒ <code>boolean</code>
 Whether an item pile is closed. If it is not enabled or not a container, it is always false.
 
-**Kind**: global function  
-
 | Param  | Type                             |
 |--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
@@ -479,8 +451,6 @@ Whether an item pile is closed. If it is not enabled or not a container, it is a
 ## ItemPiles.API.isItemPileContainer(target) ⇒ <code>boolean</code>
 Whether an item pile is a container. If it is not enabled, it is always false.
 
-**Kind**: global function  
-
 | Param  | Type                             |
 |--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> | 
@@ -489,8 +459,6 @@ Whether an item pile is a container. If it is not enabled, it is always false.
 
 ## ItemPiles.API.updateItemPile(target, newData, interactingToken) ⇒ <code>Promise</code>
 Updates a pile with new data.
-
-**Kind**: global function  
 
 | Param            | Type                                     | Default            |
 |------------------|------------------------------------------|--------------------|
@@ -503,8 +471,6 @@ Updates a pile with new data.
 ## ItemPiles.API.deleteItemPile(target) ⇒ <code>Promise</code>
 Deletes a pile, calling the relevant hooks.
 
-**Kind**: global function  
-
 | Param  | Type                             |
 |--------|----------------------------------|
 | target | <code>Token/TokenDocument</code> |
@@ -513,8 +479,6 @@ Deletes a pile, calling the relevant hooks.
 
 ## ItemPiles.API.isValidItemPile(document) ⇒ <code>boolean</code>
 Whether a given document is a valid pile or not
-
-**Kind**: global function  
 
 | Param    |
 |----------|
@@ -525,8 +489,6 @@ Whether a given document is a valid pile or not
 ## ItemPiles.API.refreshItemPile(target) ⇒ <code>Promise</code>
 Refreshes the target image of an item pile, ensuring it remains in sync
 
-**Kind**: global function  
-
 | Param  |
 |--------|
 | target | 
@@ -536,8 +498,6 @@ Refreshes the target image of an item pile, ensuring it remains in sync
 ## ItemPiles.API.rerenderItemPileInventoryApplication(inPileUuid, deleted) ⇒ <code>Promise</code>
 Causes all connected users to re-render a specific pile's inventory UI
 
-**Kind**: global function  
-
 | Param      | Default            |
 |------------|--------------------|
 | inPileUuid |                    | 
@@ -546,10 +506,7 @@ Causes all connected users to re-render a specific pile's inventory UI
 <a name="isItemTypeDisallowed"></a>
 
 ## ItemPiles.API.isItemTypeDisallowed(item, itemTypeFilter) ⇒ <code>boolean/string</code>
-Checks whether an item (or item data) is of a type that is not allowed. If an array whether that type is allowed
-or not, returning the type if it is NOT allowed.
-
-**Kind**: global function  
+Checks whether an item (or item data) is of a type that is not allowed. If an array whether that type is allowed or not, returning the type if it is NOT allowed.
 
 | Param          | Type                       | Default            |
 |----------------|----------------------------|--------------------|
