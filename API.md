@@ -218,13 +218,13 @@ Transfers an item from a source to a target, removing it or subtracting a number
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity transferred, the item ID that was
                                              removed from the target, and the item ID that was added to the target  
 
-| Param    | Type                                   | Description                              |
-|----------|----------------------------------------|------------------------------------------|
-| source   | <code>Actor/Token/TokenDocument</code> | The source to transfer the item from     |
-| target   | <code>Actor/Token/TokenDocument</code> | The target to transfer the item to       |
-| itemId   | <code>String</code>                    | The ID of the item to transfer           |
-| quantity | <code>Number</code>                    | How many of the item to transfer         |
-| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                             | Description                              |
+|----------|----------------------------------|------------------------------------------|
+| source   | <code>Actor/TokenDocument</code> | The source to transfer the item from     |
+| target   | <code>Actor/TokenDocument</code> | The target to transfer the item to       |
+| itemId   | <code>String</code>              | The ID of the item to transfer           |
+| quantity | <code>Number</code>              | How many of the item to transfer         |
+| force    | <code>Boolean</code>             | Whether to ignore item type restrictions |
 
 <a name="removeItem"></a>
 
@@ -233,12 +233,12 @@ Subtracts the quantity of an item on an actor. If its quantity reaches 0, the it
 
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity removed and the item ID that was removed  
 
-| Param    | Type                                   | Description                              |
-|----------|----------------------------------------|------------------------------------------|
-| target   | <code>Actor/Token/TokenDocument</code> | The target to remove an item from        |
-| itemId   | <code>String</code>                    | The itemId to remove from the target     |
-| quantity | <code>Number</code>                    | How many of the items to remove          |
-| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                             | Description                              |
+|----------|----------------------------------|------------------------------------------|
+| target   | <code>Actor/TokenDocument</code> | The target to remove an item from        |
+| itemId   | <code>String</code>              | The itemId to remove from the target     |
+| quantity | <code>Number</code>              | How many of the items to remove          |
+| force    | <code>Boolean</code>             | Whether to ignore item type restrictions |
 
 <a name="addItem"></a>
 
@@ -247,12 +247,12 @@ Adds an item to an actor.
 
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing the quantity added and the item ID that was added  
 
-| Param    | Type                                   | Description                              |
-|----------|----------------------------------------|------------------------------------------|
-| target   | <code>Actor/TokenDocument/Token</code> | The target to add an item to             |
-| itemData | <code>Object</code>                    | The item's data to add to this target    |
-| quantity | <code>Number</code>                    | Number of them items to add              |
-| force    | <code>Boolean</code>                   | Whether to ignore item type restrictions |
+| Param    | Type                             | Description                              |
+|----------|----------------------------------|------------------------------------------|
+| target   | <code>Actor/TokenDocument</code> | The target to add an item to             |
+| itemData | <code>Object</code>              | The item's data to add to this target    |
+| quantity | <code>Number</code>              | Number of them items to add              |
+| force    | <code>Boolean</code>             | Whether to ignore item type restrictions |
 
 <a name="transferAllItems"></a>
 
@@ -262,11 +262,11 @@ Transfers all items between the source and the target.
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed
                                              from the source, and the IDs of every item that was added to the target  
 
-| Param           | Type                                   | Description                                                                      |
-|-----------------|----------------------------------------|----------------------------------------------------------------------------------|
-| source          | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items from                                             |
-| target          | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items                                               |
-| itemTypeFilters | <code>Array/Boolean</code>             | Array of item types to filter - will default to module settings if none provided |
+| Param           | Type                             | Description                                                                      |
+|-----------------|----------------------------------|----------------------------------------------------------------------------------|
+| source          | <code>Actor/TokenDocument</code> | The actor to transfer all items from                                             |
+| target          | <code>Actor/TokenDocument</code> | The actor to receive all the items                                               |
+| itemTypeFilters | <code>Array/Boolean</code>       | Array of item types to filter - will default to module settings if none provided |
 
 <a name="transferAttribute"></a>
 
@@ -275,12 +275,12 @@ Transfers a set quantity of an attribute from a source to a target, removing it 
 
 **Returns**: <code>Promise</code> - The number of the attribute that were transferred  
 
-| Param     | Type                                   | Description                               |
-|-----------|----------------------------------------|-------------------------------------------|
-| source    | <code>Actor/Token/TokenDocument</code> | The source to transfer the attribute from |
-| target    | <code>Actor/Token/TokenDocument</code> | The target to transfer the attribute to   |
-| attribute | <code>String</code>                    | The path to the attribute to transfer     |
-| quantity  | <code>Number</code>                    | How many of the attribute to transfer     |
+| Param     | Type                             | Description                               |
+|-----------|----------------------------------|-------------------------------------------|
+| source    | <code>Actor/TokenDocument</code> | The source to transfer the attribute from |
+| target    | <code>Actor/TokenDocument</code> | The target to transfer the attribute to   |
+| attribute | <code>String</code>              | The path to the attribute to transfer     |
+| quantity  | <code>Number</code>              | How many of the attribute to transfer     |
 
 <a name="removeAttribute"></a>
 
@@ -302,11 +302,11 @@ Adds a set quantity of an attribute on an actor
 
 **Returns**: <code>Promise</code> - Returns how much quantity of the attribute were added to the target  
 
-| Param     | Type                                   | Description                                                     |
-|-----------|----------------------------------------|-----------------------------------------------------------------|
-| target    | <code>Actor/Token/TokenDocument</code> | The target whose attribute will have a set quantity added to it |
-| attribute | <code>String</code>                    | The path of the attribute to add to                             |
-| quantity  | <code>Number</code>                    | How many of the attribute's quantity to add                     |
+| Param     | Type                             | Description                                                     |
+|-----------|----------------------------------|-----------------------------------------------------------------|
+| target    | <code>Actor/TokenDocument</code> | The target whose attribute will have a set quantity added to it |
+| attribute | <code>String</code>              | The path of the attribute to add to                             |
+| quantity  | <code>Number</code>              | How many of the attribute's quantity to add                     |
 
 <a name="transferAllAttributes"></a>
 
@@ -316,10 +316,10 @@ Transfers all dynamic attributes from a source to a target, removing it or subtr
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing attributes that were transferred as keys with
                                              the values being the quantity of that attribute that was transferred  
 
-| Param  | Type                                   | Description                                |
-|--------|----------------------------------------|--------------------------------------------|
-| source | <code>Actor/Token/TokenDocument</code> | The source to transfer the attributes from |
-| target | <code>Actor/Token/TokenDocument</code> | The target to transfer the attributes to   |
+| Param  | Type                             | Description                                |
+|--------|----------------------------------|--------------------------------------------|
+| source | <code>Actor/TokenDocument</code> | The source to transfer the attributes from |
+| target | <code>Actor/TokenDocument</code> | The target to transfer the attributes to   |
 
 <a name="transferEverything"></a>
 
@@ -328,11 +328,11 @@ Transfers all items and attributes between the source and the target.
 
 **Returns**: <code>Promise.&lt;Object&gt;</code> - An object containing an array of the IDs of every item that was removed from the source, and the IDs of every item that was added to the target  
 
-| Param           | Type                                   | Description                                         |
-|-----------------|----------------------------------------|-----------------------------------------------------|
-| source          | <code>Actor/Token/TokenDocument</code> | The actor to transfer all items and attributes from |
-| target          | <code>Actor/Token/TokenDocument</code> | The actor to receive all the items and attributes   |
-| itemTypeFilters | <code>Array/Boolean</code>             | Item types to filter                                |
+| Param           | Type                             | Description                                         |
+|-----------------|----------------------------------|-----------------------------------------------------|
+| source          | <code>Actor/TokenDocument</code> | The actor to transfer all items and attributes from |
+| target          | <code>Actor/TokenDocument</code> | The actor to receive all the items and attributes   |
+| itemTypeFilters | <code>Array/Boolean</code>       | Item types to filter                                |
 
 <a name="turnTokenIntoItemPile"></a>
 
