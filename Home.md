@@ -4,7 +4,7 @@
 - [API](https://github.com/Haxxer/FoundryVTT-ItemPiles/wiki/API)
 - [Hooks](https://github.com/Haxxer/FoundryVTT-ItemPiles/wiki/Hooks)
 
-### Basic Usage
+## Basic Usage
 
 When you first drag and drop an item on the canvas, you will be prompted by a dialog whether you want to create a new item pile. Holding **Left Alt** before drag and dropping will immediately create the default item pile.
 
