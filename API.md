@@ -18,7 +18,7 @@
 </dd>
 </dl>
 
-## Functions
+## Setting Methods
 
 <dl>
 <dt><a href="#setActorClassType">setActorClassType(inClassType)</a> ⇒ <code>Promise</code></dt>
@@ -36,6 +36,10 @@
 <dt><a href="#setItemTypeFilters">setItemTypeFilters(inFilters)</a> ⇒ <code>Promise</code></dt>
 <dd><p>Sets the filters for item types eligible for interaction within this system</p>
 </dd>
+
+
+## Item Pile Methods
+
 <dt><a href="#createItemPile">createItemPile(position, [items], [pileActorName])</a> ⇒ <code>Promise</code></dt>
 <dd><p>Creates the default item pile token at a location.</p>
 </dd>
