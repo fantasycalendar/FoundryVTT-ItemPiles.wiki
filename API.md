@@ -118,6 +118,12 @@ or not, returning the type if it is NOT allowed.</p>
 <dt><a href="#isValidItemPile">isValidItemPile(document)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Whether a given document is a valid pile or not</p>
 </dd>
+<dt><a href="#isItemPileEmpty">isItemPileEmpty(target)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Whether the item pile is empty</p>
+</dd>
+<dt><a href="#getPileAttributes">getPileAttributes(target)</a> ⇒ <code>array</code></dt>
+<dd><p>Returns the attributes this item pile can transfer</p>
+</dd>
 <dt><a href="#refreshItemPile">refreshItemPile(target)</a> ⇒ <code>Promise</code></dt>
 <dd><p>Refreshes the target image of an item pile, ensuring it remains in sync</p>
 </dd>
@@ -542,9 +548,31 @@ Whether a given document is a valid pile or not
 
 **Kind**: global function  
 
-| Param |
-| --- |
-| document | 
+| Param | Type |
+| --- | --- |
+| document | <code>TokenDocument</code> \| <code>Actor</code> | 
+
+<a name="isItemPileEmpty"></a>
+
+## isItemPileEmpty(target) ⇒ <code>boolean</code>
+Whether the item pile is empty
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| target | <code>TokenDocument</code> \| <code>Actor</code> | 
+
+<a name="getPileAttributes"></a>
+
+## getPileAttributes(target) ⇒ <code>array</code>
+Returns the attributes this item pile can transfer
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| target | <code>TokenDocument</code> \| <code>Actor</code> | 
 
 <a name="refreshItemPile"></a>
 
