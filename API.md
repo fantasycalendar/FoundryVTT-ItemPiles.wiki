@@ -86,6 +86,28 @@
 <dt><a href="#deleteItemPile">deleteItemPile(target)</a> ⇒ <code>Promise</code></dt>
 <dd><p>Deletes a pile, calling the relevant hooks.</p>
 </dd>
+<dt><a href="#isValidItemPile">isValidItemPile(document)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Whether a given document is a valid pile or not</p>
+</dd>
+<dt><a href="#isItemPileEmpty">isItemPileEmpty(target)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Whether the item pile is empty</p>
+</dd>
+<dt><a href="#getItemPileItemTypeFilters">getItemPileItemTypeFilters(target)</a> ⇒ <code>Array</code></dt>
+<dd><p>Returns the item type filters for a given item pile</p>
+</dd>
+<dt><a href="#getItemPileItems">getItemPileItems(target, [itemTypeFilters])</a> ⇒ <code>Array</code></dt>
+<dd><p>Returns the items this item pile can transfer</p>
+</dd>
+<dt><a href="#getItemPileAttributes">getItemPileAttributes(target)</a> ⇒ <code>array</code></dt>
+<dd><p>Returns the attributes this item pile can transfer</p>
+</dd>
+<dt><a href="#refreshItemPile">refreshItemPile(target)</a> ⇒ <code>Promise</code></dt>
+<dd><p>Refreshes the target image of an item pile, ensuring it remains in sync</p>
+</dd>
+<dt><a href="#rerenderItemPileInventoryApplication">rerenderItemPileInventoryApplication(inPileUuid, [deleted])</a> ⇒ <code>Promise</code></dt>
+<dd><p>Causes all connected users to re-render a specific pile&#39;s inventory UI</p>
+</dd>
+</dl>
 
 ### Items & Attributes
 
@@ -126,28 +148,6 @@
 <dd><p>Checks whether an item (or item data) is of a type that is not allowed. If an array whether that type is allowed
 or not, returning the type if it is NOT allowed.</p>
 </dd>
-<dt><a href="#isValidItemPile">isValidItemPile(document)</a> ⇒ <code>boolean</code></dt>
-<dd><p>Whether a given document is a valid pile or not</p>
-</dd>
-<dt><a href="#isItemPileEmpty">isItemPileEmpty(target)</a> ⇒ <code>boolean</code></dt>
-<dd><p>Whether the item pile is empty</p>
-</dd>
-<dt><a href="#getItemPileItemTypeFilters">getItemPileItemTypeFilters(target)</a> ⇒ <code>Array</code></dt>
-<dd><p>Returns the item type filters for a given item pile</p>
-</dd>
-<dt><a href="#getItemPileItems">getItemPileItems(target, [itemTypeFilters])</a> ⇒ <code>Array</code></dt>
-<dd><p>Returns the items this item pile can transfer</p>
-</dd>
-<dt><a href="#getItemPileAttributes">getItemPileAttributes(target)</a> ⇒ <code>array</code></dt>
-<dd><p>Returns the attributes this item pile can transfer</p>
-</dd>
-<dt><a href="#refreshItemPile">refreshItemPile(target)</a> ⇒ <code>Promise</code></dt>
-<dd><p>Refreshes the target image of an item pile, ensuring it remains in sync</p>
-</dd>
-<dt><a href="#rerenderItemPileInventoryApplication">rerenderItemPileInventoryApplication(inPileUuid, [deleted])</a> ⇒ <code>Promise</code></dt>
-<dd><p>Causes all connected users to re-render a specific pile&#39;s inventory UI</p>
-</dd>
-</dl>
 
 <a name="ACTOR_CLASS_TYPE"></a>
 
