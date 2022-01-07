@@ -137,7 +137,6 @@
 <dt><a href="#transferEverything">transferEverything(source, target, [itemTypeFilters])</a> ⇒ <code>Promise.&lt;object&gt;</code></dt>
 <dd><p>Transfers all items and attributes between the source and the target.</p>
 </dd>
-</dl>
 
 ### Utility
 
@@ -148,6 +147,7 @@
 <dd><p>Checks whether an item (or item data) is of a type that is not allowed. If an array whether that type is allowed
 or not, returning the type if it is NOT allowed.</p>
 </dd>
+</dl>
 
 <a name="ACTOR_CLASS_TYPE"></a>
 
