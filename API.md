@@ -107,7 +107,6 @@
 <dt><a href="#rerenderItemPileInventoryApplication">rerenderItemPileInventoryApplication(inPileUuid, [deleted])</a> ⇒ <code>Promise</code></dt>
 <dd><p>Causes all connected users to re-render a specific pile&#39;s inventory UI</p>
 </dd>
-</dl>
 
 ### Items & Attributes
 
@@ -138,6 +137,7 @@
 <dt><a href="#transferEverything">transferEverything(source, target, [itemTypeFilters])</a> ⇒ <code>Promise.&lt;object&gt;</code></dt>
 <dd><p>Transfers all items and attributes between the source and the target.</p>
 </dd>
+</dl>
 
 ### Utility
 
