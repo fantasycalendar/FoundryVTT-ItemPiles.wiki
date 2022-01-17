@@ -57,10 +57,10 @@ ItemPiles.API.revertTokensFromItemPiles(selectedTokens);
 <dt><a href="#createItemPile">createItemPile(position, { items, pileActorName })</a> ⇒ <code>Promise</code></dt>
 <dd><p>Creates the default item pile token at a location.</p>
 </dd>
-<dt><a href="#turnTokensIntoItemPiles">turnTokensIntoItemPiles(targets, pileSettings, tokenSettings)</a> ⇒ <code>Promise.&lt;Array&gt;</code></dt>
+<dt><a href="#turnTokensIntoItemPiles">turnTokensIntoItemPiles(targets, { pileSettings, tokenSettings })</a> ⇒ <code>Promise.&lt;Array&gt;</code></dt>
 <dd><p>Turns tokens and its actors into item piles</p>
 </dd>
-<dt><a href="#revertTokensFromItemPiles">revertTokensFromItemPiles(targets, tokenSettings)</a> ⇒ <code>Promise.&lt;Array&gt;</code></dt>
+<dt><a href="#revertTokensFromItemPiles">revertTokensFromItemPiles(targets, { tokenSettings })</a> ⇒ <code>Promise.&lt;Array&gt;</code></dt>
 <dd><p>Reverts tokens from an item pile into a normal token and actor</p>
 </dd>
 <dt><a href="#openItemPile">openItemPile(target, interactingToken)</a> ⇒ <code>Promise</code></dt>
@@ -99,6 +99,8 @@ ItemPiles.API.revertTokensFromItemPiles(selectedTokens);
 <dt><a href="#deleteItemPile">deleteItemPile(target)</a> ⇒ <code>Promise</code></dt>
 <dd><p>Deletes a pile, calling the relevant hooks.</p>
 </dd>
+<dt><a href="#openItemPileInventory">openItemPileInventory(target, userId, inspectingTarget, useDefaultCharacter)</a> ⇒ <code>Promise</code></dt>
+<dd></dd>
 <dt><a href="#isValidItemPile">isValidItemPile(document)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Whether a given document is a valid pile or not</p>
 </dd>
@@ -263,7 +265,7 @@ Creates the default item pile token at a location.
 
 ---
 
-## turnTokensIntoItemPiles(targets, pileSettings, tokenSettings) ⇒ <code>Promise.&lt;Array&gt;</code>
+## turnTokensIntoItemPiles(targets, { pileSettings, tokenSettings }) ⇒ <code>Promise.&lt;Array&gt;</code>
 Turns tokens and its actors into item piles
 **Returns**: <code>Promise.&lt;Array&gt;</code> - The uuids of the targets after they were turned into item piles  
 
@@ -277,7 +279,7 @@ Turns tokens and its actors into item piles
 
 ---
 
-## revertTokensFromItemPiles(targets, tokenSettings) ⇒ <code>Promise.&lt;Array&gt;</code>
+## revertTokensFromItemPiles(targets, { tokenSettings }) ⇒ <code>Promise.&lt;Array&gt;</code>
 Reverts tokens from an item pile into a normal token and actor
 **Returns**: <code>Promise.&lt;Array&gt;</code> - The uuids of the targets after they were reverted from being item piles  
 
@@ -427,6 +429,21 @@ Deletes a pile, calling the relevant hooks.
 | Param | Type |
 | --- | --- |
 | target | <code>Token/TokenDocument</code> | 
+
+
+<a name="openItemPileInventory"></a>
+
+---
+
+## openItemPileInventory(target, userIds, { inspectingTarget, useDefaultCharacter }) ⇒ <code>Promise</code>
+Remotely opens an item pile's inventory, if you have permission to edit the item pile. Passing a user ID, or a list of user IDs, will cause those users to open the item pile.
+
+| Param | Type | Description |
+| --- | --- | --- |
+| target | <code>Token/TokenDocument/Actor</code> | The item pile actor or token whose inventory to open |
+| userIds | <code>array&lt;string&gt;</code> | The IDs of the users that should open this item pile inventory |
+| inspectingTarget | <code>boolean/Token/TokenDocument/Actor</code> | This will force the users to inspect this item pile as a specific character |
+| useDefaultCharacter | <code>boolean</code> | Causes the users to inspect the item pile inventory as their default character |
 
 <a name="isValidItemPile"></a>
 
