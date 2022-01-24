@@ -35,7 +35,7 @@
   - [item-piles-preDropItems](#item-piles-preDropItems)
   - [item-piles-dropItems](#item-piles-dropItems)
   - [item-piles-preTransferItems](#item-piles-preTransferItems)
-  - [item-piles-transferItemss](#item-piles-transferItems)
+  - [item-piles-transferItems](#item-piles-transferItems)
   - [item-piles-preAddItems](#item-piles-preAddItems)
   - [item-piles-addItems](#item-piles-addItems)
   - [item-piles-preRemoveItems](#item-piles-preRemoveItems)
