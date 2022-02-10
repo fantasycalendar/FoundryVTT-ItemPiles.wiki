@@ -1,8 +1,9 @@
 ## Table of Contents
 
 ### Documentation
-- [API](https://github.com/Haxxer/FoundryVTT-ItemPiles/wiki/API)
-- [Hooks](https://github.com/Haxxer/FoundryVTT-ItemPiles/wiki/Hooks)
+- [API](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/API)
+- [Hooks](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/Hooks)
+- [Supported Systems](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/Supported-Systems)
 
 ## Basic Usage
 
@@ -28,7 +29,7 @@ If you drag and drop an item on an existing item pile, you will be prompted whet
 
 If you are a player, you can inspect piles by double-clicking on them. You need to have a token next to the item pile in order to inspect it, unless the item pile configured has a larger interaction distance. As a GM, you can inspect any pile by holding **Left Control** and double-clicking, and you can inspect **as** someone else by shift-selecting a token and the item pile token, and holding **Left Control** and double-clicking.
 
-![Inspecting as player 2](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-ItemPiles/master/docs/images/wiki-inspect-as.jpg)
+![Inspecting as player 2](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-ItemPiles/master/docs/images/wiki-inspect-as.png)
 
 *Chest is from [Forgotten Adventures](https://www.forgotten-adventures.net/product/map-making/assets/table-clutter-pack-08/)*
 
