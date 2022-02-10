@@ -3,7 +3,7 @@
 ### Documentation
 - [API](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/API)
 - [Hooks](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/Hooks)
-- [Supported Systems](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/Supported-Systems)
+- [Supported Systems](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/Supported-Systems)
 
 ## Basic Usage
 
