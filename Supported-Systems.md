@@ -6,10 +6,18 @@
 - [D&D 3.5e SRD](https://foundryvtt.com/packages/D35E)
 - [Savage Worlds Adventure Edition](https://foundryvtt.com/packages/swade)
 - [Tormenta20](https://foundryvtt.com/packages/tormenta20)
+- [Warhammer Fantasy Roleplay 4th Ed](https://foundryvtt.com/packages/wfrp4e)
+- [Splittermond](https://foundryvtt.com/packages/splittermond)
+- [Starfinder](https://foundryvtt.com/packages/sfrpg)
+- [Star Wars FFG](https://foundryvtt.com/packages/starwarsffg)
+- [Index Card RPG](https://foundryvtt.com/packages/icrpg)
+- [Forbidden Lands](https://foundryvtt.com/packages/forbidden-lands)
+- [Fallout 2d20](https://foundryvtt.com/packages/fallout)
 
 ## Semi-supported systems
 
-- [Pathfinder 2e](https://foundryvtt.com/packages/pf2e) - While Item Piles _works_ in this system, item piles is not strictly needed as PF2e already has a robust loot actor & token system, and feature rich systems.
+- [Pathfinder 2e](https://foundryvtt.com/packages/pf2e) - While Item Piles _works_ in this system, item piles is not
+  strictly needed as PF2e already has a robust loot actor & token system, and feature rich systems.
 
 ## Requesting New Systems
 
