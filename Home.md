@@ -1,7 +1,7 @@
 ## Table of Contents
 
 ### Item Piles Documentation
-- [API](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/Item-Piles)
+- [Basic Item Piles Usage](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/Item-Piles)
 
 ### Developer Documentation
 - [API](https://github.com/fantasycalendar/FoundryVTT-ItemPiles/wiki/API)
